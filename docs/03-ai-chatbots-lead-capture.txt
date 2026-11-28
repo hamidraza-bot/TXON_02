@@ -1,0 +1,35 @@
+AI Chatbots and Lead Capture
+============================
+
+Hamid Raza builds AI chatbots that talk to website visitors and turn
+them into leads. A lead is a potential customer who has shared their
+name, contact details, and what they are interested in.
+
+A lead capture chatbot works like this. A visitor opens the chat on a
+business website and asks a question or describes what they need. The
+chatbot, powered by a large language model, understands the message and
+replies in a natural conversation. During the conversation it collects
+the visitor's details and saves them as a lead, so the business can
+follow up later.
+
+One example is the AI chatbot built for a heating and air conditioning
+(HVAC) business. Visitors can ask about heating and cooling services,
+and the chatbot answers their questions and captures their details for
+a callback. The chatbot was built as a demo website with a frequently
+asked questions section.
+
+Another example is a text summarizer built with Python. It takes a long
+piece of text and produces a short summary of the main points, using an
+AI model.
+
+Hamid's chatbot and lead capture work is part of his freelance work as
+an AI Automation Engineer on Upwork. He offers AI agents, chatbots, and
+n8n workflows at a rate of 20 US dollars per hour.
+
+About Hamid Raza
+----------------
+
+Hamid Raza is a BS Computer Science student at Riphah International
+University, Sahiwal Campus. He is an AI Intern at TXON Group Pvt. Ltd.,
+a role he has held since November 2026. He builds AI agents, chatbots,
+and n8n automations.

@@ -1,0 +1,28 @@
+Aria — AI Voice Receptionist
+============================
+
+Aria is an AI voice receptionist built by Hamid Raza. It answers phone
+calls automatically, 24 hours a day, 7 days a week, so a business never
+misses a call even when nobody is available to pick up the phone.
+
+When a caller rings, Aria greets them, listens to what they need, and
+answers their questions in a natural conversation. It can book
+appointments for the caller and take down their details as a lead.
+
+Every call is logged. Aria saves the lead's details to Google Sheets so
+the business has a record of who called and what they asked for. After a
+call, Aria also sends a summary of the conversation by email through
+Gmail, so the business owner can read what happened without listening to
+a recording.
+
+The Aria system has two parts. The first part is a Python demo server
+that provides a chat and booking interface, so the receptionist can be
+tried out in a web browser. The second part is an n8n workflow that
+connects the pieces together in this order: a Webhook receives the call
+information, an AI Agent step holds the conversation and decides what to
+do, then the result is written to Google Sheets, and finally a summary is
+sent through Gmail.
+
+Aria was built as a demonstration project. It shows how an AI agent, a
+workflow automation tool, and everyday business tools such as Google
+Sheets and Gmail can work together as one system.

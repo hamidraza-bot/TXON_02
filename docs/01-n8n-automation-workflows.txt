@@ -1,0 +1,36 @@
+n8n Automation Workflows
+========================
+
+Hamid Raza builds automation workflows with n8n, an open-source workflow
+automation tool. A workflow connects a trigger, such as a webhook or a
+schedule, to a series of steps that run automatically without manual work.
+
+Hamid maintains a public library of n8n automation templates on GitHub.
+The library contains seven workflows. Each workflow is stored as a JSON
+file that can be imported into n8n, together with a README file that
+explains what the workflow does and how to set it up.
+
+The seven workflows in the library are:
+
+1. AI Lead Capture Chatbot — captures leads from a chat conversation and
+   stores them for follow-up.
+2. AI Voice Receptionist — the n8n side of Aria, the AI voice
+   receptionist described in the Aria document.
+3. AI Virtual Assistant — an assistant that works with Gmail and Google's
+   Gemini model to help with everyday tasks.
+4. SEO Content Engine — generates search-engine-optimised content.
+5. Business Listings Scraper — collects business listing information and
+   saves it to Google Sheets.
+6. Inventory Sync Automation — keeps inventory data in sync between
+   systems, built around the Whatnot and Shopify platforms.
+7. AI Email Assistant — reads email with Gmail and Gemini, detects the
+   intent and tone of each message, and drafts replies. It works in a
+   draft-first mode, so no email is sent without a person reviewing it.
+
+Each workflow follows the same basic pattern: a trigger starts the
+workflow, an AI step understands or generates text, and a final step
+saves the result somewhere useful, such as Google Sheets or Gmail.
+
+Hamid's n8n work is part of his freelance work as an AI Automation
+Engineer on Upwork, where he offers AI automation, AI agents, chatbots,
+and n8n workflows at a rate of 20 US dollars per hour.
